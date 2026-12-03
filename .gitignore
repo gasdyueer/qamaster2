@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行时产生的数据：真实截图、回答记录、个人配置
+log/
+config.json
+config.json.tmp
+
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
